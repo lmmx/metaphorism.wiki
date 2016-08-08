@@ -8,7 +8,7 @@
  
 ---
 
-Fantastical note: _Vulkan commander_, 7 06 16:
+_(Fantastical note: `Vulkan commander`, 7 06 16:)_
 <pre>* “Caps Log: M<sub>em</sub> L<sub>at</sub> <sup>i</sup> complete”
 * “sh(e)ared vertical engaged: __initial skans__”
 * “Where we wait, we sail into the turving”
