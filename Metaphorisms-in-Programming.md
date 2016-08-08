@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/oliveira-2015-metaphorisms-in-programming.png)
