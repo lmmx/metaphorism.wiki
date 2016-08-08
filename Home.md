@@ -1,6 +1,6 @@
 Welcome to the metaphorism wiki!
 
-Collated topics:
+## Collated topics:
 
 - `Machine vision`
 - `Computer vision`
