@@ -9,11 +9,11 @@
 ---
 
 Fantastical note: _Vulkan commander_, 7 06 16:
-> - “Caps Log: M<sub>em</sub> L<sub>at</sub> <sup>i</sup> complete”
-> - “sh(e)ared vertical engaged: __initial skans__”
-> - “Where we wait, we sail into the turving”
-> - “_t*_ : RECEIVER : <sup>_8μh_</sup><sub>_ρgr_</sub> SECTOR ::”
-> - [a map of the arrangement of armoured bubbles in the quadrant]
+<pre>* “Caps Log: M<sub>em</sub> L<sub>at</sub> <sup>i</sup> complete”
+* “sh(e)ared vertical engaged: __initial skans__”
+* “Where we wait, we sail into the turving”
+* “_t*_ : RECEIVER : <sup>_8μh_</sup><sub>_ρgr_</sub> SECTOR ::”
+* [a map of the arrangement of armoured bubbles in the quadrant]</pre>
 
 ---
 
