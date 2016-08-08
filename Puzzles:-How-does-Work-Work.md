@@ -27,4 +27,4 @@ Fantastical note: _Vulkan commander_, 7 06 16:
 - moisture movement and retention in soils
 - Liquid uptake by absorbent products
 - flow of working fluid in heat pipes
-- fast arctic soils
+- frost heaving in silty arctic soils
