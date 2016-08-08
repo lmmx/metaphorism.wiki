@@ -7,3 +7,4 @@ Welcome to the metaphorism wiki!
 - `Visibility`
 - `Differential privacy`
 - `Static analysis`
+- `Computational chemistry`
