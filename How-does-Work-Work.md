@@ -1,7 +1,0 @@
-- Lever
-- Piston
-- Free Energy <=> Work
-- Expanding ideal gas (lever goes up, gas goes up, entropy goes up - rising tide lifts all, work done)
-  - **heat sucked in from surroundings**
-    - the thermodynamic metaphor missing from my copermutation [thought experiment](https://github.com/lmmx/copermut/wiki/permutation-graphs-and-copermutations), a reason for verticals to attract :-)
-    - (actually, not true: I came up with wicking/capillary processes the day before finding this)
